@@ -1,6 +1,6 @@
 # 📫 VLK Mailer
 
-##### A Nodemailer Provider per 🚀 Strapi!
+##### Un Provider Nodemailer per 🚀 Strapi!
 
 ##### Indice:
 
@@ -56,7 +56,7 @@ Seleziona **VlkMailer** come email provider predefinito e compila il form insere
 
 # 🎓 Esempi
 
-Se ad esempio vuoi spedire una email quando un nuovo utente si registra al tuo sito, vai nella cartella */api/member/models/Member.js* dove traverai il modello del tuo utente (La cartella potrebbe essere differenze a seconda del nome della risorsa che vuoi modificare, in questo esempio si chiama Member)
+Se ad esempio vuoi spedire una email quando un nuovo utente si registra al tuo sito, vai nella cartella */api/member/models/Member.js* dove troverai il modello del tuo utente (La cartella potrebbe essere differenze a seconda del nome della risorsa che vuoi modificare, in questo esempio si chiama Member)
 
 Quindi modifica il metodo **afterCreate** in questo modo:
 
