@@ -44,7 +44,7 @@ Seleziona **VlkMailer** come email provider predefinito e compila il form insere
 - **subject**: Il soggetto dell'email
 - **text**: Il testo dell'email (non HTML qui!)
 - **html**: L'HTML, quindi il template vero e proprio!
-- **secure**: Abilità SSL
+- **secure**: Abilità TLS
 - **pool**: Se è settato a *true* il provider userà pooled connections (di default è *false*) invece di creare una nuova connessione per ogni email
 - **maxConnections**: Il numero di connessioni simultanee al tuo server SMTP (default è 5)
 
